@@ -1,0 +1,4 @@
+# https://github.com/buildbuddy-io/buildbuddy-toolchain?tab=readme-ov-file#ubuntu-2404-image
+common --remote_default_exec_properties=container-image=docker://gcr.io/flame-public/rbe-ubuntu24-04@sha256:f7db0d4791247f032fdb4451b7c3ba90e567923a341cc6dc43abfc283436791a
+common --remote_default_exec_properties=OSFamily=Linux
+common --noremote_upload_local_results
